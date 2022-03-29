@@ -33,7 +33,7 @@ Documentation text from Melissa.
 Documentation text from Melissa.
 <div align="left">
       <a href="https://www.youtube.com/watch?v=sJzBNAkVOK8">
-         <img src="https://www.youtube.com/watch?v=sJzBNAkVOK8/0.jpg" style="width:100%;">
+         <img src="sJzBNAkVOK8/0.jpg" style="width:100%;">
       </a>
 </div>
 
